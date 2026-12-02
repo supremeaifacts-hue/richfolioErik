@@ -56,7 +56,7 @@ on:
         default: false
         type: boolean
   schedule:
-    - cron: '0 22 * * *'
+    - cron: '30 22 * * SUN'
 # Workflow-level env applies to every step in every job. The user-facing
 # Actions Variable is `TIME_ZONE` (matches the rest of richfolio's env
 # naming style); we map it to POSIX `TZ` here, which Node.js natively
